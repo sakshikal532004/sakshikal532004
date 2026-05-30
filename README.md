@@ -16,17 +16,32 @@
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-🔹 **Aadhar Card Based Complaint System** (React.js | Java | MongoDB)
-• Built complaint tracking & grievance workflow system
+### Aadhar Card Based Complaint System
+React.js | Java | MongoDB
+- Aadhaar-based grievance management platform
+- Complaint tracking and resolution workflow
 
-🔹 **AI-Based Waste Classification App** (Android | ML)
-• AI-based waste detection + nearest recycling center
+### Store Rating System
+- Full-stack application for reviewing and rating stores
+- User authentication and feedback management
 
-🔹 **Attendance Digitalization System** (HTML | CSS | JS | PHP)
-• Automated tracking + defaulter email system
+### Brand Identity Generator
+- AI-powered logo and brand identity generation
+- Automated branding assistance for businesses
 
+### AI-Based Waste Classification App
+Android | Machine Learning
+- Smart waste classification and recycling guidance
+
+### Attendance Digitalization System
+HTML | CSS | JavaScript | PHP
+- Automated attendance management and email notifications
+
+### Farm-To-Table
+- Platform connecting farmers directly with consumers
+- Supports transparent agricultural commerce
 ---
 
 ## 📊 DSA
