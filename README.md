@@ -1,77 +1,78 @@
 # 👋 Hi, I'm Sakshi Kalyankar
 
 🎓 B.Tech in Computer Science Engineering (2026 Graduate)
-🤖 AI/ML Engineer | RAG Developer | Data Engineering Enthusiast
-💻 Python Developer | Backend Developer | Open Source Learner
+🤖 **Data Engineer & AI Developer** | Python | SQL | PySpark | Databricks | RAG
+| Full-Stack & Backend Developer | MERN | Java
 
 ---
 
 ## 🚀 About Me
 
-I'm passionate about building AI-powered applications and scalable data solutions. I enjoy working with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), machine learning, backend development, and modern data engineering tools.
+I'm a **Data Engineer & AI Developer** passionate about building scalable data pipelines, AI-powered applications, and full-stack web solutions. I work with **Python, SQL, PySpark, Databricks, RAG/LLMs**, and the **MERN stack** to build practical and production-oriented applications.
 
-I'm continuously learning production-ready AI systems, cloud technologies, distributed data processing, and system design while solving DSA problems to strengthen my software engineering skills.
+I'm continuously learning **advanced data engineering, AI systems, cloud technologies, distributed data processing, and system design**, while strengthening my software engineering skills through hands-on projects and problem solving.
 
-**🎯 Currently Looking For**
+### 🎯 Open to Opportunities
 
-* AI Engineer
-* AI/ML Developer
-* RAG Developer
 * Data Engineer
+* Junior SQL Developer
+* AI Engineer
+* AI/ML Engineer
+* Software Engineer
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 📊 Data Engineering
 
 * Python
 * SQL
-* Java
-* JavaScript
+* PySpark
+* Apache Spark
+* Databricks
+* ETL Pipelines
+* Data Processing
+* Medallion Architecture
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
 
 * Machine Learning
 * Deep Learning
 * Natural Language Processing (NLP)
 * Large Language Models (LLMs)
 * Retrieval-Augmented Generation (RAG)
+* LangChain
 * Prompt Engineering
+* Vector Search
 
-### Data Engineering
+### 💻 Full-Stack & Backend Development
 
-* Databricks
-* Apache Spark
-* PySpark
-* ETL Pipelines
-* Data Processing
-* Data Warehousing (Basics)
-
-### Backend Development
-
+* Java
+* JavaScript
+* React.js
+* Node.js
+* Express.js
 * FastAPI
 * Flask
 * REST APIs
-* Node.js
-* Express.js
+* MERN Stack
 
-### Databases
+### 🗄️ Databases
 
 * MySQL
 * MongoDB
+* FAISS
 
-### Frameworks & Libraries
+### 📚 Libraries & Frameworks
 
-* LangChain
-* Streamlit
 * Pandas
 * NumPy
 * Scikit-learn
 * TensorFlow
-* React.js
+* Streamlit
 
-### Tools & Platforms
+### 🧰 Tools & Platforms
 
 * Git
 * GitHub
@@ -79,9 +80,8 @@ I'm continuously learning production-ready AI systems, cloud technologies, distr
 * VS Code
 * Jupyter Notebook
 * Google Colab
-* Databricks
 
-### Core Computer Science
+### 🧠 Core Computer Science
 
 * Data Structures & Algorithms
 * Object-Oriented Programming
@@ -93,82 +93,64 @@ I'm continuously learning production-ready AI systems, cloud technologies, distr
 
 # 🚀 Featured Projects
 
-### 🤖 DocuMind-AI (RAG)
+### 📊 SalesLake - end-to-end ETL pipeline
 
-**Python • LangChain • FAISS • Google Gemini • Streamlit**
+**Databricks • PySpark • SQL • Delta Lake • Power BI**
 
-* Built a Retrieval-Augmented Generation (RAG) chatbot for querying PDF documents.
-* Implemented semantic search using vector embeddings.
-* Integrated Google Gemini for intelligent question answering.
-* Designed an interactive Streamlit interface with chat history.
+* Built an end-to-end **ETL pipeline** using Bronze → Silver → Gold architecture.
+* Implemented **data quality checks, validation, and transformation** using PySpark.
+* Created **Power BI dashboards and AI-driven insights** for business analytics.
 
----
+### 🤖 DocuMind-AI
 
-### 📊 End-to-End Data Engineering Pipeline
+**Python • RAG • LangChain • Gemini • ChromaDB • Streamlit**
 
-**Databricks • PySpark • SQL • ETL**
+* Built a **multi-PDF RAG assistant** for intelligent document querying.
+* Implemented **embeddings, semantic search, and conversational memory**.
+* Integrated **Gemini/Ollama LLMs** with voice-based interaction.
 
-* Built Bronze, Silver, and Gold data pipelines.
-* Processed large datasets using Apache Spark.
-* Performed data cleaning, transformation, and aggregation.
-* Created analytics-ready datasets following Medallion Architecture.
+### ♻️ AI Waste Classification
 
----
+**Python • Machine Learning • Image Classification**
 
-### 💬 Brand Identity Generator
+* Built an AI system for **automated waste classification**.
+* Classified **plastic, metal, glass, paper, and organic waste**.
+* Applied machine learning for **smart waste segregation and sustainability**.
 
-**Python • LLMs • FastAPI**
+### 🪪 Aadhaar Card Based Complaint System
 
-* Generated business names, logos, taglines, and branding ideas using AI.
-* Developed backend APIs for AI-powered content generation.
-* Automated branding workflows for startups and small businesses.
+**MongoDB • Express.js • React.js • Node.js**
 
----
+* Built a **MERN-based complaint management system** using Aadhaar-based user identification.
+* Implemented **complaint registration, tracking, and management** through REST APIs.
+* Developed a **responsive interface** for users and administrators.
 
-### ♻️ AI Waste Classification System
+### 🎓 Bridge Learning
 
-**Python • Machine Learning**
+**MongoDB • Express.js • React.js • Node.js**
 
-* Classified waste into recyclable and non-recyclable categories.
-* Trained and evaluated image classification models.
-* Promoted smart waste management using AI.
-
----
-
-### 🌾 Farm-To-Table Platform
-
-**MERN Stack**
-
-* Built a full-stack platform connecting farmers directly with consumers.
-* Implemented secure authentication and product management.
-* Designed responsive user interfaces and REST APIs.
+* Built a **MERN-based tutoring platform** connecting students and tutors.
+* Implemented **user management and REST APIs**.
+* Developed a responsive platform for **accessible learning support**.
 
 ---
 
 ## 📈 Currently Learning
 
-* Advanced Data Engineering
-* Apache Spark & PySpark
-* Databricks
-* System Design
-* AWS for Data Engineering
-* MLOps
-* Distributed Systems
+* Advanced Data Engineering with **PySpark & Databricks**
+* **AWS** for Data Engineering
+* **AI Engineering & LLM Applications**
+* **MLOps & Model Deployment**
+* **Distributed Data Processing**
+* **System Design**
 
 ---
 
 ## 💻 Coding Practice
 
-✔ Data Structures & Algorithms
-
-* Arrays
-* Strings
-* Linked Lists
-* Stack
-* Queue
-* Trees
-* Graphs
-* Dynamic Programming
+* Practicing **Data Structures & Algorithms** for software engineering interviews.
+* Solving **SQL problems** focused on Data Engineering and data analysis.
+* Improving problem-solving through consistent practice on **LeetCode & GeeksforGeeks**.
 
 ---
 
@@ -182,5 +164,4 @@ https://www.linkedin.com/in/sakshi-kalyankar-b84b22286/
 💻 **GitHub:**
 https://github.com/sakshikal532004
 
-⭐ Thanks for visiting my profile! I'm always excited to collaborate on AI, Machine Learning, RAG, and Data Engineering projects.
-
+⭐ Thanks for visiting my profile! I'm always open to opportunities and collaborations in **Data Engineering, AI, and Software Development**.
